@@ -1,7 +1,7 @@
 # Perrin's Road Bikes
 
 
-## Summary
+## Purchase Summary
 
 | | Giant OCR 1 | Schwinn Peloton | Giant OCR C3 | Total |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@
 *_Additional costs to initially getting the bike on the road, not including
 accessories and ongoing maintenance._
 
-### Specs
+### Specs Summary
 
 | | Giant OCR 1 | Schwinn Peloton | Giant OCR C3 |
 |---|---|---|---|
