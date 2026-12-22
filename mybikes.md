@@ -7,9 +7,12 @@
 |---|---|---|---|---|
 | Purchase date | 2025-05-05 | 2025-10-04 | 2026-12-12 | |
 | Purchase price | $300 | $325 | $375 | $1000 |
-| Additional costs | $155 | $173 | $291 | $619 |
+| Additional costs* | $155 | $173 | $291 | $619 |
 | Total cost | $455 | $498 | $666 | $1619 |
 | Original MSRP | $1,100 | $1,600 | $1,850 | |
+
+*_Additional costs to initially getting the bike on the road, not including
+accessories and ongoing maintenance._
 
 ### Specs
 
